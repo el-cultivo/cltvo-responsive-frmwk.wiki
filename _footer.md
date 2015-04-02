@@ -1,1 +1,1 @@
-[Contancto de *El cultivo*](http://www.elcultivo.mx/nosotros/#contacto)
+[Contacto de *El cultivo*](http://www.elcultivo.mx/nosotros/#contacto)
