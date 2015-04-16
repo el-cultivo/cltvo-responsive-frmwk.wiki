@@ -96,20 +96,3 @@ Finalmente la clase *centrado* hace que el contenido se dentro del elemento qued
 	<div class=”columns grande-2 centrado”> ¡HOLA! </div>
 </div> 
 ```
-## Estilos del Framework
-
-Los estilos  del framework se definen en [SASS](http://sass-lang.com/) (Syntactically Awesome Stylesheets) una extensión del lenguaje [CSS](http://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada) que ayuda a facilitar el uso de estilos y que es necesario para Ultraligero. SASS (en el amplio contexto de ambas sintaxis) extiende CSS proveyendo de varios mecanismos que están presentes en los lenguajes de programación tradicionales, particularmente lenguajes orientados a objetos, no disponible para CSS como tal.
-
-Para poder visualizar SASS es necesario que sea compilado ya que los navegadores no lo soportan por sí mismos. Para más información de Sass y los compiladores que soportan este formato  [ver guia de Sass](http://sass-lang.com/guide).
-
-### Modificando el documento de configuración *_CONFIG.SCSS*
-
-* **$border-debug** Esta opción permite ver las filas, cuadriculas, cuadros y columnas con bordes para entender cómo se organiza el sitio web.
-* **$base** y **$base-px** Tamaño base. Estos parámetros cambian la separación entre columnas y el margen lateral en las filas
-* **$row-max-width** y **$min-device-width** Tamaños mínimos. Indican el ancho máximo y mínimo que tendrá el sitio.
- * $row-max-width Se utilizan para calcular el ancho de las filas y todos los tamaños de ajustan a la proporción entre la base y esta unidad. $base-porcentaje: percentage($base-px / $row-max-width); // no cambiar
-* **$cols:** Define el numero de columnas que tendra la pagina.
-* **$tamanos** *Mod Scale* define la lista de tamaños posibles de usar en el sitio. Esta variable se utiliza por medio de la función `tamano()`. [ver lista completa](http://modularscale.com/scale/?px1=17&px2=14&ra1=1.618&ra2=0)
-* **$break-chico** , **$break-medio** y **$break-grande** Determinan las medidas para el tamaño de pantalla chica, mediana y grande respectivamente.
-* **$color-destacado** , **$color-destacado2** , **$color-fondo** , **$color-texto** , **$color-principal** y **$color-claro** Determinan los colores principales del sitio.
-* **$fuente-sans** , **$fuente-cond** y **$fuente-serif** Definen las tipografías usadas en el framework
